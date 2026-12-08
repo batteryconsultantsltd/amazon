@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Amazon</string>
+
+    <string name="app_title">AMAZON</string>
+    <string name="app_subtitle">DISPATCH FLOOR</string>
+    <string name="loading">LOADING</string>
+
+    <string name="play">PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="back">BACK</string>
+    <string name="next">NEXT</string>
+    <string name="levels">LEVELS</string>
+    <string name="missions">MISSIONS</string>
+    <string name="collection">COLLECTION</string>
+    <string name="tutorial">TUTORIAL</string>
+    <string name="settings">SETTINGS</string>
+    <string name="disclaimer">FOR ENTERTAINMENT ONLY - NO REAL PURCHASES</string>
+
+    <string name="menu_shift_ready">SHIFT READY</string>
+    <string name="menu_brief">Group parcels by zone and clear the belt before cut-off.</string>
+    <string name="menu_hint">PICK A PARCEL TO LIGHT UP ITS WHOLE ZONE BLOCK</string>
+    <string name="menu_no_shift">NO SHIFT LOGGED YET</string>
+
+    <string name="stat_best">BEST</string>
+    <string name="stat_stage">STAGE</string>
+    <string name="stat_rating">RATING</string>
+    <string name="stat_quota">QUOTA</string>
+    <string name="stat_streak">STREAK</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_parcels">PARCELS</string>
+    <string name="stat_best_streak">BEST STREAK</string>
+    <string name="stat_coins">COINS</string>
+
+    <string name="caption_stage_of">STAGE %1$d OF %2$d</string>
+    <string name="caption_missions_ready">%1$d READY TO CLAIM</string>
+    <string name="caption_missions_active">%1$d IN PROGRESS</string>
+    <string name="caption_missions_none">EVERY ORDER CLAIMED</string>
+    <string name="caption_stickers">%1$d OF %2$d STICKERS</string>
+    <string name="caption_tutorial_steps">FOUR STEPS</string>
+
+    <string name="game_stage">STAGE %1$d</string>
+    <string name="game_clock">%1$02d:%2$02d</string>
+    <string name="game_cutoff">CUT-OFF</string>
+    <string name="game_overtime">OVERTIME</string>
+    <string name="game_hint">PICK A PARCEL TO GROUP ITS ZONE</string>
+    <string name="game_route">ZONE %1$s - %2$d PARCELS - PLUS %3$s</string>
+    <string name="game_route_bonus">LANE BONUS x1.3</string>
+    <string name="game_dispatch">DISPATCH</string>
+    <string name="game_misroute">MISROUTE</string>
+    <string name="game_jam">BELT JAM</string>
+    <string name="game_reshuffle">BELT JAMMED - RESHUFFLING</string>
+    <string name="game_dealing">STAGING THE BELT</string>
+    <string name="quota_value">%1$d/%2$d</string>
+    <string name="streak_value">x%1$s</string>
+    <string name="bay_loaded">%1$d/%2$d</string>
+
+    <string name="zone_a">A</string>
+    <string name="zone_b">B</string>
+    <string name="zone_c">C</string>
+    <string name="zone_d">D</string>
+    <string name="zone_north">NORTH</string>
+    <string name="zone_east">EAST</string>
+    <string name="zone_south">SOUTH</string>
+    <string name="zone_west">WEST</string>
+
+    <string name="result_title">SHIFT REPORT</string>
+    <string name="result_cleared">SHIPMENT CLEARED</string>
+    <string name="result_cutoff">CUT-OFF MISSED</string>
+    <string name="result_seals">SEALS REVOKED</string>
+    <string name="result_jammed">BELT JAMMED OUT</string>
+    <string name="result_mission">MISSION ADVANCED</string>
+    <string name="result_no_mission">NO MISSION PROGRESS THIS SHIFT</string>
+    <string name="result_sticker">NEW STICKER STAMPED</string>
+    <string name="result_mission_delta">PLUS %1$d - %2$s</string>
+
+    <string name="level_map_title">LEVEL MAP</string>
+    <string name="level_locked">LOCKED</string>
+    <string name="level_stars">%1$d OF 3 STARS</string>
+    <string name="level_zones">%1$d ZONES - QUOTA %2$d</string>
+
+    <string name="tutorial_title">TUTORIAL</string>
+    <string name="tutorial_step">STEP %1$d OF %2$d</string>
+    <string name="tutorial_one_title">PICK A PARCEL</string>
+    <string name="tutorial_one_body">One touch lights the whole connected block of parcels stamped for the same zone.</string>
+    <string name="tutorial_two_title">CHECK THE ROUTE</string>
+    <string name="tutorial_two_body">The route line names the zone, counts the parcels and shows what the block pays.</string>
+    <string name="tutorial_three_title">DISPATCH</string>
+    <string name="tutorial_three_body">The block slides into its bay. A block of one parcel is a misroute and costs a seal.</string>
+    <string name="tutorial_four_title">WATCH THE SEALS</string>
+    <string name="tutorial_four_body">Three misroutes end the shift. So does the cut-off clock, unless overtime opens.</string>
+
+    <string name="collection_title">COLLECTION</string>
+    <string name="collection_counter">%1$d OF %2$d STICKERS</string>
+    <string name="collection_empty">NOTHING STAMPED YET - CLEAR A SHIFT TO EARN YOUR FIRST STICKER</string>
+
+    <string name="sticker_first_run">FIRST SHIFT</string>
+    <string name="sticker_first_run_hint">Finish any shift.</string>
+    <string name="sticker_clean_sheet">CLEAN SHEET</string>
+    <string name="sticker_clean_sheet_hint">Clear a shift without a single misroute.</string>
+    <string name="sticker_night_owl">NIGHT OWL</string>
+    <string name="sticker_night_owl_hint">Clear stage three.</string>
+    <string name="sticker_streak_five">FIVE IN A ROW</string>
+    <string name="sticker_streak_five_hint">Reach a streak of five dispatches.</string>
+    <string name="sticker_priority">PRIORITY SEAL</string>
+    <string name="sticker_priority_hint">Dispatch a priority parcel.</string>
+    <string name="sticker_overtime">OVERTIME HERO</string>
+    <string name="sticker_overtime_hint">Clear a shift inside the overtime window.</string>
+    <string name="sticker_rating_s">RATING S</string>
+    <string name="sticker_rating_s_hint">Finish a shift with an S rating.</string>
+    <string name="sticker_heavy">HEAVY HAULER</string>
+    <string name="sticker_heavy_hint">Reach stage four.</string>
+    <string name="sticker_lane">LANE MASTER</string>
+    <string name="sticker_lane_hint">Score two thousand in one shift.</string>
+    <string name="sticker_quota">QUOTA KING</string>
+    <string name="sticker_quota_hint">Dispatch forty parcels in total.</string>
+    <string name="sticker_marathon">MARATHON</string>
+    <string name="sticker_marathon_hint">Reach stage seven.</string>
+    <string name="sticker_vault">COIN VAULT</string>
+    <string name="sticker_vault_hint">Bank three hundred coins.</string>
+
+    <string name="missions_title">MISSIONS</string>
+    <string name="mission_claim">CLAIM</string>
+    <string name="mission_claimed">CLAIMED</string>
+    <string name="missions_all_done">EVERY ORDER CLAIMED - A NEW SET ARRIVES AFTER YOUR NEXT SHIFT</string>
+    <string name="mission_reward">PLUS %1$d COINS</string>
+    <string name="mission_progress">%1$d OF %2$d</string>
+    <string name="mission_dispatch">Dispatch parcels across your shifts.</string>
+    <string name="mission_streak">Reach a dispatch streak of four.</string>
+    <string name="mission_clean">Clear shifts without a misroute.</string>
+    <string name="mission_score">Bank score in a single shift.</string>
+    <string name="mission_priority">Dispatch priority parcels.</string>
+    <string name="mission_stages">Clear stages of the dispatch floor.</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="setting_zone_codes">ZONE CODES</string>
+    <string name="setting_zone_codes_hint">Draw the zone letter on every parcel, so colour is never the only channel.</string>
+    <string name="setting_shift_length">SHIFT LENGTH</string>
+    <string name="setting_shift_standard">STANDARD 75S</string>
+    <string name="setting_shift_extended">EXTENDED 95S</string>
+    <string name="setting_reduced_motion">REDUCED MOTION</string>
+    <string name="setting_reduced_motion_hint">Drop the board shake and the celebration confetti. Functional motion stays.</string>
+    <string name="setting_reset">RESET PROGRESS</string>
+    <string name="setting_reset_hint">Wipe best score, stars, coins, stickers and missions.</string>
+    <string name="reset_title">RESET PROGRESS</string>
+    <string name="reset_body">This clears every logged shift, sticker and coin. It cannot be undone.</string>
+    <string name="reset_confirm">RESET</string>
+    <string name="reset_cancel">KEEP</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+
+    <string name="pause_title">SHIFT PAUSED</string>
+    <string name="pause_body">The cut-off clock is held while this panel is open.</string>
+    <string name="pause_resume">RESUME</string>
+
+    <string name="cd_logo">Dispatch emblem</string>
+    <string name="cd_home">Hub</string>
+    <string name="cd_pause">Pause the shift</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_parcel">Parcel for zone %1$s</string>
+    <string name="cd_seals">%1$d of %2$d seals left</string>
+    <string name="cd_score">Score %1$s</string>
+    <string name="cd_dispatch_disabled">Disabled, pick a parcel group first</string>
+    <string name="cd_locked">Locked</string>
+    <string name="cd_sticker">Sticker %1$s</string>
+</resources>
